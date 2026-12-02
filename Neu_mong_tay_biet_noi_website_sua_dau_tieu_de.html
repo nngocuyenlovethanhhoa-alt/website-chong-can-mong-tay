@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nếu móng tay biết nói... Hãy để chúng được yêu thương – dự án khuyến khích xây dựng thói quen chăm sóc móng tay tích cực.">
+<title>Nếu móng tay biết nói... Hãy để chúng được yêu thương</title>
+<style>
+:root{--rose:#bd6688;--rose2:#e9a9bd;--ink:#382b32;--muted:#786872;--cream:#fff9f7;--pink:#fff0f4;--line:#f0dce4;--green:#3b876a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:rgba(255,249,247,.94);backdrop-filter:blur(12px);position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:13px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:.03em;color:var(--rose)}.mark{width:42px;height:42px;border-radius:15px;background:linear-gradient(145deg,#f8d8e3,#fff);display:grid;place-items:center;border:1px solid #efcbd8}.mark svg{width:27px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem;color:var(--muted)}nav a:hover{color:var(--rose)}
+.hero{padding:76px 0 64px;background:radial-gradient(circle at 85% 20%,#f8dce6 0,transparent 28%),linear-gradient(135deg,#fff8f7,#fff0f4)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:36px}.eyebrow{color:var(--rose);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
+h1{font-family:Arial,Helvetica,sans-serif;font-size:clamp(2.1rem,5.2vw,4.2rem);line-height:1.2;margin:16px 0;color:#713e56;letter-spacing:0;overflow-wrap:normal;word-break:normal;text-wrap:balance}h1 span{display:block;color:var(--rose);margin-top:3px}.lead{font-size:1.13rem;color:var(--muted);max-width:650px}.pill{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:99px;padding:7px 13px;color:#92536d;font-size:.86rem;font-weight:700}
+.hero-art{min-height:310px;border-radius:34px;background:linear-gradient(145deg,#f3c9d8,#fff9f7 65%);display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid #f0d5df}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #fff9f7;border-radius:50%;width:240px;height:240px}.hero-art:after{width:310px;height:310px}.hand{font-size:8rem;z-index:1;filter:drop-shadow(0 12px 10px #b56d8840)}.art-note{position:absolute;z-index:2;bottom:24px;background:#ffffffd9;border-radius:18px;padding:10px 16px;font-family:Georgia,serif;color:#89516b}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--rose);color:white;border:0;border-radius:99px;padding:12px 20px;font-weight:800;cursor:pointer;box-shadow:0 8px 18px #bd66882b}.btn:hover{transform:translateY(-1px);background:#a95075}.btn.secondary{background:white;color:var(--rose);border:1px solid var(--line);box-shadow:none}
+section{padding:68px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 34px}.section-head h2{font-family:Arial,Helvetica,sans-serif;color:#713e56;font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.38;margin:10px 0;padding:.08em 0 .12em;overflow:visible;word-break:normal;overflow-wrap:normal}.section-head p{color:var(--muted);margin:0}
+.members{background:white}.member-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.member{padding:19px 14px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(180deg,#fff,#fff8fa);text-align:center}.avatar{width:58px;height:58px;border-radius:20px;margin:0 auto 12px;display:grid;place-items:center;background:#f9e1e9;color:#a45174;font-size:1.35rem;font-weight:900}.member h3{font-size:.98rem;margin:0 0 4px}.role{font-size:.8rem;color:var(--rose);font-weight:800}.member p{font-size:.78rem;color:var(--muted);margin:5px 0 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:22px;padding:23px;box-shadow:0 10px 30px #8c52600b}.card-icon{font-size:1.8rem}.card h3{margin:8px 0;color:#78445d}.card p{color:var(--muted);margin:0}.soft{background:#fff0f4}
+.tips{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.tip{display:flex;gap:14px;background:white;border:1px solid var(--line);border-radius:18px;padding:18px}.num{flex:0 0 36px;height:36px;border-radius:12px;background:#f8e0e8;color:#a45174;display:grid;place-items:center;font-weight:900}.tip h3{margin:0 0 4px;font-size:1rem}.tip p{margin:0;color:var(--muted);font-size:.92rem}
+.tracker{background:linear-gradient(135deg,#fff1f5,#fffaf8)}.tracker-box{max-width:850px;margin:auto;background:white;border:1px solid var(--line);border-radius:28px;padding:clamp(20px,4vw,36px);box-shadow:0 18px 45px #8c526012}.tracker-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.field label{display:block;font-weight:800;margin-bottom:7px}.field input{width:100%;border:1px solid #e8d2dc;border-radius:13px;padding:12px 14px;font:inherit;color:var(--ink);background:#fffdfd}.hint{font-size:.82rem;color:var(--muted);margin-top:6px}.stat{border-radius:20px;background:#fff6f8;padding:22px;text-align:center}.days{font-size:3.3rem;line-height:1.1;font-weight:900;color:var(--rose)}.rating{font-size:1.25rem;font-weight:900;color:#75435b;margin-top:8px}.progress{height:10px;background:#f5e4ea;border-radius:99px;overflow:hidden;margin:15px 0 8px}.progress>div{height:100%;background:linear-gradient(90deg,#d77d9d,#9d5575);width:0%;transition:width .3s}.tracker-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.tracker-msg{font-size:.9rem;color:var(--muted);margin-top:12px}
+.milestones{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:20px}.milestone{padding:13px 9px;text-align:center;border:1px solid var(--line);border-radius:15px;background:#fffafb;font-size:.82rem}.milestone b{display:block;color:#8d4c69;font-size:1rem}
+.note{background:#fff;border-left:4px solid var(--rose2);padding:14px 17px;border-radius:0 14px 14px 0;color:var(--muted);font-size:.9rem;margin-top:18px}
+footer{background:#57384a;color:#fff1f5;padding:36px 0;text-align:center}footer p{margin:5px 0;color:#f0dce4;font-size:.9rem}.footer-brand{font-family:Georgia,serif;font-size:1.8rem}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:240px}.member-grid{grid-template-columns:repeat(2,1fr)}.member:last-child{grid-column:span 2}.cards{grid-template-columns:1fr}.milestones{grid-template-columns:repeat(3,1fr)}nav{display:none}}
+@media(max-width:560px){section{padding:50px 0}.tips,.tracker-grid{grid-template-columns:1fr}.member-grid{grid-template-columns:1fr 1fr}.member:last-child{grid-column:span 2}.milestones{grid-template-columns:repeat(2,1fr)}.hero{padding:52px 0}.top{padding:10px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="#home"><span class="mark"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 33C10 27 8 18 13 12c3-4 7-2 7 2 0-4 4-6 7-2 5 6 3 15-7 21Z" fill="#bd6688"/><path d="M20 29c0-7 1-11 6-16" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></span><span>NẾU MÓNG TAY BIẾT NÓI...</span></a>
+  <nav><a href="#members">Đội ngũ</a><a href="#harm">Tác hại</a><a href="#tips">Bí quyết</a><a href="#tracker">Theo dõi hành trình</a></nav>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid">
+ <div><div class="eyebrow">Dự án xây dựng thói quen tích cực</div>
+ <h1>NẾU MÓNG TAY<br><span>BIẾT NÓI...</span></h1>
+ <p class="lead">Nếu móng tay biết nói... hãy để chúng được yêu thương. Cùng tìm hiểu về thói quen cắn móng tay, lựa chọn những cách thay thế phù hợp và kiên trì chăm sóc đôi bàn tay mỗi ngày.</p>
+ <p><span class="pill">DỰ ÁN: NẾU MÓNG TAY BIẾT NÓI...</span></p><p style="font-weight:850;color:#9b5273">HÃY ĐỂ CHÚNG ĐƯỢC YÊU THƯƠNG</p>
+ <a class="btn" href="#tracker">Bắt đầu hành trình →</a>
+ </div>
+ <div class="hero-art" aria-label="Minh họa bàn tay được chăm sóc"><div class="hand">🤲</div><div class="art-note">Hãy để chúng được yêu thương</div></div>
+</div></section>
+
+<section class="members" id="members"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">Những người thực hiện dự án</div><h2>Đội ngũ đứng sau ý tưởng</h2><p>Mỗi thành viên đều góp sức để phát triển ý tưởng thành một giải pháp hữu ích.</p></div>
+ <div class="member-grid">
+  <article class="member"><div class="avatar">VT</div><h3>Võ Lê Uyên Thi</h3><div class="role">Principal</div><p>Người tạo dự án</p></article>
+  <article class="member"><div class="avatar">NU</div><h3>Nguyễn Ngọc Uyên</h3><div class="role">Vice Principal</div><p>Đồng điều phối</p></article>
+  <article class="member"><div class="avatar">HD</div><h3>Hồ Thị Huyền Diệu</h3><div class="role">Student 1</div><p>Thành viên</p></article>
+  <article class="member"><div class="avatar">MQ</div><h3>Nguyễn Văn Minh Quân</h3><div class="role">Student 2</div><p>Thành viên</p></article>
+  <article class="member"><div class="avatar">PT</div><h3>Lê Phương Thảo</h3><div class="role">Student 3</div><p>Thành viên</p></article>
+ </div>
+</div></section>
+
+<section id="harm"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">Hiểu để thay đổi</div><h2>Cắn móng tay có thể gây ra điều gì?</h2><p>Cắn móng tay có thể trở thành thói quen lặp lại khi lo lắng, buồn chán hoặc mất tập trung. Nếu diễn ra thường xuyên, thói quen này có thể ảnh hưởng đến móng và vùng da xung quanh.</p></div>
+ <div class="cards">
+  <article class="card"><div class="card-icon">🩹</div><h3>Tổn thương da quanh móng</h3><p>Cắn hoặc kéo da quanh móng có thể gây trầy xước, đau rát và làm tăng nguy cơ viêm nhiễm.</p></article>
+  <article class="card"><div class="card-icon">💅</div><h3>Ảnh hưởng đến móng</h3><p>Móng có thể bị sứt, gãy, biến dạng hoặc trở nên nhạy cảm khi thói quen diễn ra kéo dài.</p></article>
+  <article class="card"><div class="card-icon">🦠</div><h3>Đưa vi khuẩn vào miệng</h3><p>Bàn tay thường xuyên tiếp xúc với nhiều bề mặt. Đưa móng tay hoặc ngón tay vào miệng có thể khiến cơ thể tiếp xúc với vi sinh vật.</p></article>
+  <article class="card"><div class="card-icon">🌷</div><h3>Mất tự tin</h3><p>Một số người có thể cảm thấy ngại khi để lộ bàn tay, giao tiếp, chụp ảnh hoặc tham gia các hoạt động.</p></article>
+  <article class="card"><div class="card-icon">🔁</div><h3>Khó nhận ra thói quen</h3><p>Nhiều người cắn móng tay gần như vô thức khi học tập, xem màn hình hoặc chờ đợi.</p></article>
+  <article class="card"><div class="card-icon">🧩</div><h3>Có thể khó tự kiểm soát</h3><p>Nếu thói quen gây đau, tổn thương hoặc khiến bạn rất khó dừng lại, hãy chia sẻ với người lớn đáng tin cậy hoặc nhân viên y tế.</p></article>
+ </div>
+</div></section>
+
+<section class="soft" id="tips"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">Bí quyết nhỏ mỗi ngày</div><h2>Thay một thói quen bằng một lựa chọn tốt hơn</h2><p>Không cần thay đổi hoàn hảo ngay lập tức. Hãy thử từng cách và chọn điều phù hợp với mình.</p></div>
+ <div class="tips">
+  <article class="tip"><div class="num">1</div><div><h3>Nhận biết thời điểm dễ cắn móng</h3><p>Ghi lại lúc bạn thường cắn móng: khi căng thẳng, học bài, xem phim hay buồn chán. Nhận biết là bước đầu để thay đổi.</p></div></article>
+  <article class="tip"><div class="num">2</div><div><h3>Chuẩn bị hoạt động thay thế</h3><p>Khi muốn cắn móng tay, hãy thử cầm bút, bóp một quả bóng mềm, gấp giấy hoặc đan hai bàn tay vào nhau trong chốc lát.</p></div></article>
+  <article class="tip"><div class="num">3</div><div><h3>Chăm sóc móng gọn gàng</h3><p>Giữ móng tay sạch sẽ, nhẹ nhàng giũa những cạnh sắc và chăm sóc vùng da quanh móng để hạn chế cảm giác vướng víu.</p></div></article>
+  <article class="tip"><div class="num">4</div><div><h3>Giữ tay bận rộn</h3><p>Khi đọc sách hoặc xem video, hãy chuẩn bị một vật dụng nhỏ, an toàn để cầm nắm thay vì đưa tay lên miệng.</p></div></article>
+  <article class="tip"><div class="num">5</div><div><h3>Tạo lời nhắc tích cực</h3><p>Dán ghi chú ở bàn học hoặc đặt lời nhắc nhẹ nhàng: “Dừng lại một chút, mình có thể chọn cách khác”.</p></div></article>
+  <article class="tip"><div class="num">6</div><div><h3>Nhờ người thân đồng hành</h3><p>Chia sẻ mục tiêu với người mà bạn tin tưởng. Bạn có thể nhờ họ nhắc nhở nhẹ nhàng, không chê bai hoặc khiến bạn cảm thấy xấu hổ.</p></div></article>
+  <article class="tip"><div class="num">7</div><div><h3>Chia mục tiêu thành từng ngày</h3><p>Hãy bắt đầu với một khoảng thời gian ngắn, sau đó tăng dần khi bạn cảm thấy sẵn sàng. Đừng quên ghi nhận từng tiến bộ của mình.</p></div></article>
+  <article class="tip"><div class="num">8</div><div><h3>Kiên nhẫn khi lỡ quay lại thói quen</h3><p>Nếu lỡ cắn móng tay, điều đó không có nghĩa là mọi nỗ lực trước đây trở nên vô ích. Hãy tìm hiểu nguyên nhân và tiếp tục cố gắng từ hôm nay.</p></div></article>
+ </div>
+ <div class="note"><strong>Lưu ý về miếng dán:</strong> Miếng dán hiện mới là ý tưởng sản phẩm và chưa có mẫu thử. Trước khi sử dụng, cần lựa chọn và kiểm tra vật liệu để bảo đảm phù hợp với da. Không dán lên vùng da bị trầy xước, viêm hoặc kích ứng. Sản phẩm không thay thế lời khuyên của nhân viên y tế.</div>
+</div></section>
+
+<section class="tracker" id="tracker"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">Theo dõi hành trình của bạn</div><h2>Lịch theo dõi hành trình thay đổi thói quen</h2><p>Mỗi ngày bạn chú ý và lựa chọn không cắn móng tay là một bước tiến. Công cụ này giúp bạn theo dõi thời gian kể từ ngày bắt đầu và gửi đến bạn những lời động viên.</p></div>
+ <div class="tracker-box">
+  <div class="tracker-grid">
+   <div>
+    <div class="field"><label for="startDate">Ngày bạn bắt đầu hành trình</label><input id="startDate" type="date"></div>
+    <p class="hint">Chọn ngày bạn bắt đầu cố gắng không cắn móng tay. Dữ liệu được lưu trên trình duyệt của thiết bị này.</p>
+    <div class="field" style="margin-top:18px"><label for="goal">Mục tiêu tiếp theo</label><select id="goal" style="width:100%;padding:12px;border:1px solid #e8d2dc;border-radius:13px;font:inherit;background:#fffdfd"><option value="3">3 ngày</option><option value="7" selected>7 ngày</option><option value="14">14 ngày</option><option value="30">30 ngày</option></select></div>
+    <div class="tracker-actions"><button class="btn" id="saveBtn">Lưu hành trình</button><button class="btn secondary" id="todayBtn">Mình đã giữ vững hôm nay</button></div>
+   </div>
+   <div class="stat">
+    <div class="eyebrow">Thời gian kể từ ngày bắt đầu</div><div class="days" id="days">0</div><div style="font-weight:800;color:#81536a">ngày</div>
+    <div class="rating" id="rating">Bắt đầu hành trình 🌱</div>
+    <div class="progress"><div id="progressBar"></div></div>
+    <div class="hint" id="progressText">Mỗi bước nhỏ đều đáng ghi nhận.</div>
+   </div>
+  </div>
+  <div class="milestones">
+   <div class="milestone"><b>0–1 ngày</b>Khởi đầu 🌱</div>
+   <div class="milestone"><b>2–6 ngày</b>Đang cố gắng 🌼</div>
+   <div class="milestone"><b>7–13 ngày</b>Tốt ⭐</div>
+   <div class="milestone"><b>14–29 ngày</b>Rất tốt 🌷</div>
+   <div class="milestone"><b>30+ ngày</b>Xuất sắc 🏆</div>
+  </div>
+  <div class="note" id="encourage">Bạn không cần hoàn hảo. Hãy bắt đầu bằng một ngày và tiếp tục từng chút một.</div>
+  <p class="tracker-msg">Nút “Mình đã giữ vững hôm nay” chỉ lưu lời xác nhận của bạn trong ngày và không thay đổi ngày bắt đầu. Bộ đếm thể hiện số ngày đã trôi qua kể từ ngày bạn chọn, không tự xác minh việc bạn có cắn móng tay hay không. Nếu có ngày chưa đạt mục tiêu, đừng tự trách mình; hãy tiếp tục khi bạn sẵn sàng. Tiến bộ không phải là một cuộc thi.</p>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="section-head"><div class="eyebrow">Thông điệp từ nhóm thực hiện</div><h2>Bạn không cần thay đổi tất cả trong một ngày.<br>Hãy bắt đầu từ hôm nay.</h2><p>Hãy kiên nhẫn với bản thân, trân trọng từng tiến bộ nhỏ và tìm kiếm sự hỗ trợ khi cần thiết.</p></div>
+ <div style="text-align:center"><a class="btn" href="#home">Quay lại đầu trang ↑</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="footer-brand">Nếu móng tay biết nói... Hãy để chúng được yêu thương</div><p>Dự án: “Nếu móng tay biết nói... Hãy để chúng được yêu thương”</p><p>Được thực hiện bởi Võ Lê Uyên Thi, Nguyễn Ngọc Uyên, Hồ Thị Huyền Diệu, Nguyễn Văn Minh Quân và Lê Phương Thảo.</p><p>© 2026 • Cùng xây dựng những thói quen tích cực.</p></div></footer>
+<script>
+const dateInput=document.getElementById('startDate');
+const daysEl=document.getElementById('days'), ratingEl=document.getElementById('rating');
+const bar=document.getElementById('progressBar'), progressText=document.getElementById('progressText');
+const encourage=document.getElementById('encourage');
+const today=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
+const iso=d=>{const z=new Date(d.getTime()-d.getTimezoneOffset()*60000);return z.toISOString().slice(0,10)};
+dateInput.max=iso(today());
+function calculate(){
+ const raw=dateInput.value;
+ if(!raw){daysEl.textContent='0';ratingEl.textContent='Bắt đầu hành trình 🌱';bar.style.width='0%';progressText.textContent='Chọn ngày bắt đầu để xem hành trình của bạn.';return;}
+ const start=new Date(raw+'T00:00:00');
+ const diff=Math.max(0,Math.floor((today()-start)/86400000));
+ daysEl.textContent=diff;
+ let rating,msg;
+ if(diff<2){rating='Khởi đầu 🌱';msg='Bạn đã bắt đầu chú ý đến thói quen của mình. Đó đã là một bước đáng quý.';}
+ else if(diff<7){rating='Đang cố gắng 🌼';msg='Bạn đang luyện tập sự kiên trì. Hãy tiếp tục chọn một hoạt động thay thế khi có thôi thúc.';}
+ else if(diff<14){rating='Tốt ⭐';msg='Một tuần nỗ lực là điều đáng ghi nhận. Hãy duy trì những cách hỗ trợ đang có ích.';}
+ else if(diff<30){rating='Rất tốt 🌷';msg='Bạn đã duy trì được một khoảng thời gian đáng khích lệ. Tiếp tục chăm sóc bản thân nhé.';}
+ else {rating='Xuất sắc 🏆';msg='Một cột mốc tuyệt vời! Hãy tiếp tục duy trì thói quen tích cực theo cách phù hợp với bạn.';}
+ ratingEl.textContent=rating;encourage.textContent=msg;
+ const goal=Number(document.getElementById('goal').value);
+ const pct=Math.min(100,Math.round(diff/goal*100));
+ bar.style.width=pct+'%';
+ progressText.textContent=diff>=goal?'Bạn đã đạt mục tiêu '+goal+' ngày! Hãy đặt mục tiêu mới nếu muốn.':`Đạt ${pct}% mục tiêu ${goal} ngày tiếp theo.`;
+}
+function save(){if(!dateInput.value){alert('Vui lòng chọn ngày bắt đầu.');return;}if(dateInput.value>iso(today())){alert('Ngày bắt đầu không thể ở tương lai.');return;}localStorage.setItem('mot-lan-dung-start',dateInput.value);calculate();}
+document.getElementById('saveBtn').addEventListener('click',save);
+document.getElementById('todayBtn').addEventListener('click',()=>{
+ const key='mot-lan-dung-check-'+iso(today());
+ localStorage.setItem(key,'yes');
+ encourage.textContent='Đã ghi nhận: hôm nay bạn đã giữ vững mục tiêu. Hãy tự khen mình vì nỗ lực này! 💗';
+});
+dateInput.addEventListener('change',()=>{if(dateInput.value>iso(today())){alert('Ngày bắt đầu không thể ở tương lai.');dateInput.value='';return;}save();});
+document.getElementById('goal').addEventListener('change',calculate);
+const stored=localStorage.getItem('mot-lan-dung-start');
+if(stored)dateInput.value=stored;
+else dateInput.value='';
+calculate();
+</script>
+</body>
+</html>
